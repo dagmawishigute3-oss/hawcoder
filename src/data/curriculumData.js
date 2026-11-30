@@ -56,7 +56,29 @@ export const hawcoderSessions = [
     lectureRef: "1B",
     lectureUrl: "https://www.addiscoder.com/syllabus/2026",
     summary: "Integers, floats, booleans, strings. Arithmetic and comparison operators, type conversion with int(), float(), str().",
-    materials: []
+    materials: [
+      {
+        name: "Lecture Notebook (.ipynb)",
+        file: "./materials/session2/hawcoder_session2.ipynb",
+        type: "notebook",
+        colabUrl: "https://colab.research.google.com/github/dagmawishigute3-oss/hawcoder/blob/main/public/materials/session2/hawcoder_session2.ipynb",
+        desc: "Colab code walkthrough"
+      },
+      {
+        name: "Practice Exercises (.ipynb)",
+        file: "./materials/session2/hawcoder_session2_exercises.ipynb",
+        type: "exercises",
+        colabUrl: "https://colab.research.google.com/github/dagmawishigute3-oss/hawcoder/blob/main/public/materials/session2/hawcoder_session2_exercises.ipynb",
+        desc: "Hands-on coding problems"
+      },
+      {
+        name: "Exercise Solutions (.ipynb)",
+        file: "./materials/session2/hawcoder_session2_solutions.ipynb",
+        type: "solutions",
+        colabUrl: "https://colab.research.google.com/github/dagmawishigute3-oss/hawcoder/blob/main/public/materials/session2/hawcoder_session2_solutions.ipynb",
+        desc: "Reference answers"
+      }
+    ]
   },
   {
     session: 3,
