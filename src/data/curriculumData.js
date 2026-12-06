@@ -86,7 +86,29 @@ export const hawcoderSessions = [
     lectureRef: "2A",
     lectureUrl: "https://www.addiscoder.com/syllabus/2026",
     summary: "Conditional execution with if, elif, else. Boolean logic, string indexing, slicing, concatenation, and common string methods.",
-    materials: []
+    materials: [
+      {
+        name: "Lecture Notebook (.ipynb)",
+        file: "./materials/session3/hawcoder_session3.ipynb",
+        type: "notebook",
+        colabUrl: "https://colab.research.google.com/github/dagmawishigute3-oss/hawcoder/blob/main/public/materials/session3/hawcoder_session3.ipynb",
+        desc: "Colab code walkthrough"
+      },
+      {
+        name: "Practice Exercises (.ipynb)",
+        file: "./materials/session3/hawcoder_session3_exercises.ipynb",
+        type: "exercises",
+        colabUrl: "https://colab.research.google.com/github/dagmawishigute3-oss/hawcoder/blob/main/public/materials/session3/hawcoder_session3_exercises.ipynb",
+        desc: "Hands-on coding problems"
+      },
+      {
+        name: "Exercise Solutions (.ipynb)",
+        file: "./materials/session3/hawcoder_session3_solutions.ipynb",
+        type: "solutions",
+        colabUrl: "https://colab.research.google.com/github/dagmawishigute3-oss/hawcoder/blob/main/public/materials/session3/hawcoder_session3_solutions.ipynb",
+        desc: "Reference answers"
+      }
+    ]
   },
   {
     session: 4,
