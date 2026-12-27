@@ -146,7 +146,29 @@ export const hawcoderSessions = [
     lectureRef: "3B",
     lectureUrl: "https://www.addiscoder.com/syllabus/2026",
     summary: "Defining custom functions with def, parameters, arguments. Critical distinction between printing output and returning values.",
-    materials: []
+    materials: [
+      {
+        name: "Lecture Notebook (.ipynb)",
+        file: "./materials/session5/hawcoder_session5.ipynb",
+        type: "notebook",
+        colabUrl: "https://colab.research.google.com/github/dagmawishigute3-oss/hawcoder/blob/main/public/materials/session5/hawcoder_session5.ipynb",
+        desc: "Colab code walkthrough"
+      },
+      {
+        name: "Practice Exercises (.ipynb)",
+        file: "./materials/session5/hawcoder_session5_exercises.ipynb",
+        type: "exercises",
+        colabUrl: "https://colab.research.google.com/github/dagmawishigute3-oss/hawcoder/blob/main/public/materials/session5/hawcoder_session5_exercises.ipynb",
+        desc: "Hands-on coding problems"
+      },
+      {
+        name: "Exercise Solutions (.ipynb)",
+        file: "./materials/session5/hawcoder_session5_solutions.ipynb",
+        type: "solutions",
+        colabUrl: "https://colab.research.google.com/github/dagmawishigute3-oss/hawcoder/blob/main/public/materials/session5/hawcoder_session5_solutions.ipynb",
+        desc: "Reference answers"
+      }
+    ]
   },
   {
     session: 6,
