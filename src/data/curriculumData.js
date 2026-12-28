@@ -148,6 +148,12 @@ export const hawcoderSessions = [
     summary: "Defining custom functions with def, parameters, arguments. Critical distinction between printing output and returning values.",
     materials: [
       {
+        name: "Lecture Slides (.pptx)",
+        file: "./materials/session5/hawcoder_session5_slides.pptx",
+        type: "slides",
+        desc: "Presentation by Dagmawi Shigute & assistants"
+      },
+      {
         name: "Lecture Notebook (.ipynb)",
         file: "./materials/session5/hawcoder_session5.ipynb",
         type: "notebook",
